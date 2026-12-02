@@ -58,7 +58,7 @@ const site = {
     {
       category: "학교 졸업 과정 정보",
       icon: "📔",
-      title: "어떤 수업을 들어야하나요? (2026 1학기 기준)",
+      title: "어떤 수업을 들어야하나요?",
       slug: "classes",
     },
     {
