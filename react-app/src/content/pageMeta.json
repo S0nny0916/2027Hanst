@@ -1,0 +1,851 @@
+{
+  "classes": {
+    "icon": "📔",
+    "title": "어떤 수업을 들어야하나요? (2026 1학기 기준)",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "학교 졸업 과정 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "club-agacheong": {
+    "icon": "💌",
+    "title": "아가청",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "아기동아리"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-amazing-story": {
+    "icon": "👑",
+    "title": "어메이징 스토리",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-amission": {
+    "icon": "😎",
+    "title": "어미션",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-b2b": {
+    "icon": "📖",
+    "title": "B2B(Back to the Bible)",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "종교분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-canvas": {
+    "icon": "🎨",
+    "title": "캔버스",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "전시분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-ccc": {
+    "icon": "🫂",
+    "title": "CCC(Campus Crusade for Christ)",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "종교분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-cheer": {
+    "icon": "🥳",
+    "title": "한동대학교 응원단",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-cheonpung": {
+    "icon": "👊🏼",
+    "title": "천풍해세",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-cra": {
+    "icon": "🖥️",
+    "title": "CRA",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "전산분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-dudus": {
+    "icon": "🌍",
+    "title": "두두스",
+    "tag": {
+      "color": "#d4ac2f",
+      "text": "학술분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-fc-chayochayo": {
+    "icon": "⚽",
+    "title": "FC 차요차요",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-ghost": {
+    "icon": "👻",
+    "title": "고스트(GHOST)",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "전산분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-givingtree": {
+    "icon": "🌲",
+    "title": "기빙트리",
+    "tag": {
+      "color": "#9f765a",
+      "text": "봉사분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-go": {
+    "icon": "🌍",
+    "title": "G.O",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-gods-fellows": {
+    "icon": "🎤",
+    "title": "God’s fellows",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-grandslam": {
+    "icon": "🎾",
+    "title": "그랜드슬램",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-guide": {
+    "icon": "⭐",
+    "title": "동아리 안내",
+    "tag": null,
+    "back": {
+      "to": "/clubs",
+      "label": "← 동아리 정보"
+    }
+  },
+  "club-h-milan": {
+    "icon": "⚽",
+    "title": "H-MILAN",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-hac": {
+    "icon": "🕹️",
+    "title": "HAC",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "전시분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-hanbang-swings": {
+    "icon": "⚾",
+    "title": "한방스윙스",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-hangeom": {
+    "icon": "🗡️",
+    "title": "한검",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-hanmajiro": {
+    "icon": "🥋",
+    "title": "한마지로",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-hanpung": {
+    "icon": "🥁",
+    "title": "한풍",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-holyrams": {
+    "icon": "🏈",
+    "title": "홀리램스",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-ivf": {
+    "icon": "📚",
+    "title": "IVF",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "아기동아리"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-jeuksaedu": {
+    "icon": "🎺",
+    "title": "즉새두",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-kkundeul": {
+    "icon": "🎭",
+    "title": "꾼들",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-lamp": {
+    "icon": "💡",
+    "title": "LAMP",
+    "tag": {
+      "color": "#9f765a",
+      "text": "봉사분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-likelion": {
+    "icon": "🦁",
+    "title": "멋쟁이사자처럼",
+    "tag": {
+      "color": "#d4ac2f",
+      "text": "학술분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-linux-hackers": {
+    "icon": "🖱️",
+    "title": "리눅스해커스",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "전산분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-liquid": {
+    "icon": "🎹",
+    "title": "리퀴드",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-mic": {
+    "icon": "🖤",
+    "title": "MIC",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-mir": {
+    "icon": "✨",
+    "title": "미르",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-neo": {
+    "icon": "🎵",
+    "title": "네오",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-nk-prayer": {
+    "icon": "🙏🏼",
+    "title": "북한중보기도모임",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "종교분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-orchestra": {
+    "icon": "🎻",
+    "title": "한동 오케스트라",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-orr": {
+    "icon": "🇮🇱",
+    "title": "오르",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "아기동아리"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-palette": {
+    "icon": "🖌️",
+    "title": "팔레트",
+    "tag": {
+      "color": "#9f765a",
+      "text": "봉사분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-peacemaker": {
+    "icon": "🌿",
+    "title": "피스메이커",
+    "tag": {
+      "color": "#9f765a",
+      "text": "봉사분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-pentong": {
+    "icon": "🖊️",
+    "title": "펜통",
+    "tag": {
+      "color": "#d4ac2f",
+      "text": "학술분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-pitchpipe": {
+    "icon": "🌱",
+    "title": "피치파이프",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-reverie": {
+    "icon": "🎸",
+    "title": "레버리",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-samson": {
+    "icon": "🏋🏼‍♂️",
+    "title": "삼손",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-seulgi": {
+    "icon": "⌨️",
+    "title": "슬기짜기",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "전산분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-sfc": {
+    "icon": "🤍",
+    "title": "SFC(Student For Christ, 학생신앙운동)",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "종교분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-shebach": {
+    "icon": "🌐",
+    "title": "쉐바흐",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "아기동아리"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-sky-dance": {
+    "icon": "🌸",
+    "title": "하늘을 향한 춤",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-smash": {
+    "icon": "🏓",
+    "title": "SMASH",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-soul": {
+    "icon": "🙌🏼",
+    "title": "SOUL",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-spike": {
+    "icon": "🏐",
+    "title": "SPIKE",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "아기동아리"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-sweep": {
+    "icon": "🥋",
+    "title": "SWEEP",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-taste-and-see": {
+    "icon": "🌏",
+    "title": "맛보아 알지어다",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "아기동아리"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-the-genius": {
+    "icon": "🕹️",
+    "title": "덜지니어스",
+    "tag": {
+      "color": "#d9574e",
+      "text": "체육분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-vam": {
+    "icon": "📷",
+    "title": "V.A.M",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "전시분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-vision-mission": {
+    "icon": "🌎",
+    "title": "비전선교단",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "종교분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-youth-free-school": {
+    "icon": "🏫",
+    "title": "청소년 자유학교",
+    "tag": {
+      "color": "#9f765a",
+      "text": "봉사분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "club-zizzy": {
+    "icon": "🕺🏼",
+    "title": "Zizzy",
+    "tag": {
+      "color": "#4fa876",
+      "text": "공연분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
+  "clubs": {
+    "icon": "🎟️",
+    "title": "동아리 정보",
+    "tag": {
+      "color": "#4fa876",
+      "text": "한스트 기간 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "course-guide": {
+    "icon": "📚",
+    "title": "수강신청 길라잡이",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "학교 졸업 과정 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "deco-spot": {
+    "icon": "🎨",
+    "title": "데코 스팟",
+    "tag": {
+      "color": "#4fa876",
+      "text": "한스트 기간 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "gls-curriculum": {
+    "icon": "ℹ️",
+    "title": "GLS 교육 과정",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "학교 졸업 과정 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "gls-rules": {
+    "icon": "📝",
+    "title": "GLS 교양교육과정 이수 원칙 정리",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "학교 졸업 과정 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "ice-balance-game": {
+    "icon": "☁️",
+    "title": "밸런스 게임",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "아이스브레이킹"
+    },
+    "back": {
+      "to": "/ice-breaking",
+      "label": "← 아이스브레이킹"
+    }
+  },
+  "ice-breaking": {
+    "icon": "🧊",
+    "title": "아이스브레이킹",
+    "tag": {
+      "color": "#4fa876",
+      "text": "한스트 기간 정보"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "ice-first-meeting": {
+    "icon": "💙",
+    "title": "첫만남 대화 주제",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "아이스브레이킹"
+    },
+    "back": {
+      "to": "/ice-breaking",
+      "label": "← 아이스브레이킹"
+    }
+  },
+  "ice-questions": {
+    "icon": "💌",
+    "title": "새내기들은 어떤 것을 궁금해할까?",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "아이스브레이킹"
+    },
+    "back": {
+      "to": "/ice-breaking",
+      "label": "← 아이스브레이킹"
+    }
+  },
+  "ice-school-life": {
+    "icon": "🏫",
+    "title": "앞으로의 학교 생활에 대한 대화",
+    "tag": {
+      "color": "#4a98d9",
+      "text": "아이스브레이킹"
+    },
+    "back": {
+      "to": "/ice-breaking",
+      "label": "← 아이스브레이킹"
+    }
+  },
+  "student-card": {
+    "icon": "💳",
+    "title": "대학교 학생증 발급 안내",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "새내기"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "tb-test": {
+    "icon": "📰",
+    "title": "결핵검사 업로드 방법",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "새내기"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "todo": {
+    "icon": "❓",
+    "title": "뭐해야되나요?",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "새내기"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  }
+}
