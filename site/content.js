@@ -13,14 +13,14 @@
 window.SITE = {
   appName: "🌷 새내기 꿀팁",
   title: "새내기 NOTION 페이지.",
-  intro: "입학 준비부터 수강신청, 한스트까지. 필요한 안내를 찾아보세요.",
-  cover: "images/welcome.png",
+  intro:
+    "입학 준비부터 수강신청, 한스트까지. 필요한 안내를 찾아보세요. \n 너네 새섬이 이거 만드려고 한 3일 밤을 세워서 만들었다... 그러니까 꼭 잘봐줘 알았지? :)",
 
   // 분류: 여기 적은 순서대로 화면에 나와요. color 는 카드 왼쪽 띠 색.
   categories: [
     { name: "새내기", color: "#e66a9a" },
     { name: "학교 졸업 과정 정보", color: "#4a98d9" },
-    { name: "한동 동아리 정보", color: "#4fa876" },
+    { name: "한동의 모든 것(?)", color: "#4fa876" },
   ],
 
   posts: [
