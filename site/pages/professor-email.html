@@ -114,26 +114,5 @@
         </ul>
       </article>
     </main>
-
-    <script src="../theme.js"></script>
-    <script>
-      // "예시 복사하기" 버튼
-      for (const button of document.querySelectorAll(".copy")) {
-        button.addEventListener("click", async () => {
-          const text = button.previousElementSibling;
-          try {
-            await navigator.clipboard.writeText(text.textContent);
-            button.textContent = "복사했어요";
-          } catch {
-            // 복사가 막힌 환경에서는 글을 선택해 줘요
-            getSelection().selectAllChildren(text);
-            button.textContent = "글을 선택했어요. 복사해 주세요";
-          }
-          setTimeout(() => {
-            button.textContent = "예시 복사하기";
-          }, 2000);
-        });
-      }
-    </script>
   </body>
 </html>
