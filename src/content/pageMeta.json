@@ -536,6 +536,18 @@
       "label": "← 동아리 안내"
     }
   },
+  "club-NiBC": {
+    "icon": "✝️",
+    "title": "NiBC",
+    "tag": {
+      "color": "#9a6bb4",
+      "text": "종교분과"
+    },
+    "back": {
+      "to": "/club-guide",
+      "label": "← 동아리 안내"
+    }
+  },
   "club-sfc": {
     "icon": "🤍",
     "title": "SFC(Student For Christ, 학생신앙운동)",
@@ -815,6 +827,18 @@
   "student-card": {
     "icon": "💳",
     "title": "대학교 학생증 발급 안내",
+    "tag": {
+      "color": "#e66a9a",
+      "text": "새내기"
+    },
+    "back": {
+      "to": "/",
+      "label": "← 목록으로"
+    }
+  },
+  "professor-email": {
+    "icon": "✉️",
+    "title": "교수님께 메일 쓰는 법",
     "tag": {
       "color": "#e66a9a",
       "text": "새내기"

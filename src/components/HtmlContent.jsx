@@ -4,7 +4,26 @@ import { useNavigate } from "react-router-dom";
 export default function HtmlContent({ html }) {
   const navigate = useNavigate();
 
+  // 본문의 "예시 복사하기" 버튼: 바로 앞의 글을 복사해요.
+  async function copyExample(button) {
+    const text = button.previousElementSibling;
+    try {
+      await navigator.clipboard.writeText(text.textContent);
+      button.textContent = "복사했어요";
+    } catch {
+      // 복사가 막힌 환경에서는 글을 선택해 줘요
+      getSelection().selectAllChildren(text);
+      button.textContent = "글을 선택했어요. 복사해 주세요";
+    }
+    setTimeout(() => { button.textContent = "예시 복사하기"; }, 2000);
+  }
+
   function handleClick(event) {
+    const copyButton = event.target.closest("button.copy");
+    if (copyButton) {
+      copyExample(copyButton);
+      return;
+    }
     if (event.defaultPrevented || event.button !== 0) return;
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest("a");
