@@ -36,15 +36,16 @@ for (const post of site.posts) {
 }
 const colorOf = (name) => categories.find((c) => c.name === name).color;
 
-// 글 하나의 카드. 누르면 post.page 의 HTML 파일로 이동해요.
-function makeCard(post) {
-  return el("li", { class: "card", style: `--c: ${colorOf(post.category)}` },
-    el("a", { class: "card-link", href: post.page },
-      el("span", { class: "card-icon", "aria-hidden": "true" }, post.icon),
-      el("span", { class: "card-title" }, post.title)));
+// 글 하나의 정사각형 아이콘. 누르면 post.page 의 HTML 파일로 이동해요.
+// content.js 에 short 를 쓰면 아이콘 아래에는 그 짧은 이름이 보여요.
+function makeTile(post) {
+  return el("li", { class: "tile", style: `--c: ${colorOf(post.category)}` },
+    el("a", { class: "tile-link", href: post.page, title: post.title },
+      el("span", { class: "tile-icon", "aria-hidden": "true" }, post.icon),
+      el("span", { class: "tile-title" }, post.short || post.title)));
 }
 
-// 검색어와 분류에 맞는 카드만 다시 그리기
+// 검색어와 분류에 맞는 아이콘만 다시 그리기
 function drawList() {
   const words = searchWord.toLowerCase().split(/\s+/).filter(Boolean);
   const matches = (post) => {
@@ -64,12 +65,12 @@ function drawList() {
     if (posts.length === 0) continue;
     list.append(el("section", { class: "group" },
       el("h2", {}, category.name, el("small", {}, String(posts.length))),
-      el("ul", { class: "cards" }, ...posts.map(makeCard))));
+      el("ul", { class: "tiles" }, ...posts.map(makeTile))));
   }
   if (inner.length > 0) {
     list.append(el("section", { class: "group" },
       el("h2", {}, "글 안에서 찾은 결과", el("small", {}, String(inner.length))),
-      el("ul", { class: "cards" }, ...inner.map(makeCard))));
+      el("ul", { class: "tiles" }, ...inner.map(makeTile))));
   }
   if (found.length + inner.length === 0) {
     list.append(el("p", { class: "empty" }, "검색 결과가 없어요. 다른 단어로 찾아보세요."));

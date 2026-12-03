@@ -21,6 +21,7 @@ index.html (첫 화면)
 ├─ todo.html              뭐해야되나요?
 ├─ student-card.html      대학교 학생증 발급 안내
 ├─ tb-test.html           결핵검사 업로드 방법
+├─ professor-email.html   교수님께 메일 쓰는 법
 ├─ gls-rules.html         GLS 교양교육과정 이수 원칙 정리
 ├─ classes.html           어떤 수업을 들어야하나요?
 ├─ course-guide.html      수강신청 길라잡이
@@ -30,7 +31,7 @@ index.html (첫 화면)
 │   └─ ice-*.html         대화 주제 4개
 └─ clubs.html             동아리 정보
     └─ club-guide.html    동아리 안내
-        └─ club-*.html    동아리 56개
+        └─ club-*.html    동아리 57개
 ```
 
 `index.html` 외의 파일은 모두 `site/pages/`에 있습니다.
