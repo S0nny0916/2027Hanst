@@ -84,12 +84,19 @@ window.SITE = {
       page: "pages/gls-curriculum.html",
     },
 
-    // ---------------- 한동 동아리 정보 ----------------
+    // ---------------- 한동 정보 ----------------
     {
-      category: "한동 동아리 정보",
+      category: "한동의 모든 것(?)",
       icon: "🎟️",
       title: "동아리 정보",
       short: "동아리",
+      page: "pages/clubs.html",
+    },
+    {
+      category: "한동의 모든 것(?)",
+      icon: "🗺️",
+      title: "한동 지도",
+      short: "한동 지도",
       page: "pages/clubs.html",
     },
   ],
