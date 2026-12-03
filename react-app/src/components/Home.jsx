@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import site from "../content.js";
-import PostCard from "./PostCard.jsx";
+import PostTile from "./PostTile.jsx";
 
 // content.js 의 categories 에 없는 분류를 쓴 글도 빠지지 않게 합쳐요
 const categories = [...site.categories];
@@ -73,8 +73,8 @@ export default function Home() {
           return (
             <section className="group" key={category.name}>
               <h2>{category.name}<small>{posts.length}</small></h2>
-              <ul className="cards">
-                {posts.map((post) => <PostCard key={post.slug} post={post} color={category.color} />)}
+              <ul className="tiles">
+                {posts.map((post) => <PostTile key={post.slug} post={post} color={category.color} />)}
               </ul>
             </section>
           );
@@ -82,8 +82,8 @@ export default function Home() {
         {inner.length > 0 && (
           <section className="group">
             <h2>글 안에서 찾은 결과<small>{inner.length}</small></h2>
-            <ul className="cards">
-              {inner.map((post) => <PostCard key={post.slug} post={post} color={colorOf(post.category)} />)}
+            <ul className="tiles">
+              {inner.map((post) => <PostTile key={post.slug} post={post} color={colorOf(post.category)} />)}
             </ul>
           </section>
         )}
