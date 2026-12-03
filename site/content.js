@@ -20,7 +20,7 @@ window.SITE = {
   categories: [
     { name: "새내기", color: "#e66a9a" },
     { name: "학교 졸업 과정 정보", color: "#4a98d9" },
-    { name: "한스트 기간 정보", color: "#4fa876" },
+    { name: "한동 동아리 정보", color: "#4fa876" },
   ],
 
   posts: [
@@ -84,7 +84,7 @@ window.SITE = {
       page: "pages/gls-curriculum.html",
     },
 
-    // ---------------- 한스트 기간 정보 ----------------
+    // ---------------- 한동 동아리 정보 ----------------
     {
       category: "한동 동아리 정보",
       icon: "🎟️",
