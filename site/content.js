@@ -97,7 +97,7 @@ window.SITE = {
       icon: "🗺️",
       title: "한동 지도",
       short: "한동 지도",
-      page: "pages/clubs.html",
+      page: "pages/Map.html",
     },
   ],
 };
