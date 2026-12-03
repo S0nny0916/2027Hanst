@@ -13,8 +13,7 @@
 window.SITE = {
   appName: "🌷 새내기 꿀팁",
   title: "새내기 NOTION 페이지.",
-  intro:
-    "입학 준비부터 수강신청, 한스트까지. 필요한 안내를 찾아보세요.",
+  intro: "입학 준비부터 수강신청, 한스트까지. 필요한 안내를 찾아보세요.",
   cover: "images/welcome.png",
 
   // 분류: 여기 적은 순서대로 화면에 나와요. color 는 카드 왼쪽 띠 색.
@@ -87,20 +86,7 @@ window.SITE = {
 
     // ---------------- 한스트 기간 정보 ----------------
     {
-      category: "한스트 기간 정보",
-      icon: "🎨",
-      title: "데코 스팟",
-      page: "pages/deco-spot.html",
-    },
-    {
-      category: "한스트 기간 정보",
-      icon: "🧊",
-      title: "아이스브레이킹",
-      short: "아이스 브레이킹",
-      page: "pages/ice-breaking.html",
-    },
-    {
-      category: "한스트 기간 정보",
+      category: "한동 동아리 정보",
       icon: "🎟️",
       title: "동아리 정보",
       short: "동아리",

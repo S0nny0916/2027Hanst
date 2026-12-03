@@ -26,9 +26,6 @@ index.html (첫 화면)
 ├─ classes.html           어떤 수업을 들어야하나요?
 ├─ course-guide.html      수강신청 길라잡이
 ├─ gls-curriculum.html    GLS 교육 과정
-├─ deco-spot.html         데코 스팟
-├─ ice-breaking.html      아이스브레이킹
-│   └─ ice-*.html         대화 주제 4개
 └─ clubs.html             동아리 정보
     └─ club-guide.html    동아리 안내
         └─ club-*.html    동아리 57개
