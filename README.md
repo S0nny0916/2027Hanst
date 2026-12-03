@@ -7,9 +7,9 @@ HTML, CSS, 자바스크립트만으로 만든 웹앱입니다. 설치나 빌드 
 | 바꾸고 싶은 것 | 파일 |
 | --- | --- |
 | 글 본문 | `site/pages/*.html` |
-| 첫 화면 문구, 글 목록, 분류, 검색에 나오는 글 | `site/content.js` |
+| 첫 화면 문구, 글 목록, 분류 | `site/content.js` |
 | 색상, 글자 크기, 배치 | `site/styles.css` |
-| 목록의 검색, 분류 버튼 동작 | `site/app.js` |
+| 목록의 분류 버튼 동작 | `site/app.js` |
 | 밝은/어두운 화면 전환 | `site/theme.js` |
 | 사진 | `site/images/글이름/` |
 | PDF | `site/files/` |
@@ -46,7 +46,7 @@ index.html (첫 화면)
 
 1. `site/pages/`의 비슷한 파일을 복사해 새 이름으로 저장하고 내용을 고칩니다.
 2. 첫 화면에 보일 글은 `content.js`의 `posts`에 추가합니다.
-3. 다른 글 안에 넣을 글은 그 글의 카드 목록에 `<li>`를 추가하고, `content.js`의 `subpages`에도 추가합니다.
+3. 다른 글 안에 넣을 글은 그 글의 카드 목록에 `<li>`를 추가합니다.
 
 ## 알아둘 점
 
